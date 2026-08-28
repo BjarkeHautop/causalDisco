@@ -1,0 +1,350 @@
+---
+title: "Function reference"
+---
+
+## Overview
+
+Package overview
+
+<dl class="ref-index">
+<dt><code><a href="man/causalDisco-package.qmd">causalDisco()</a></code></dt>
+<dd>causalDisco: Causal Discovery in R</dd>
+</dl>
+
+## Causal Discovery Interface
+
+High-level interface for running causal discovery.
+
+<dl class="ref-index">
+<dt><code><a href="man/disco.qmd">disco()</a></code></dt>
+<dd>Perform Causal Discovery</dd>
+
+<dt><code><a href="man/knowledge.qmd">knowledge()</a></code></dt>
+<dd>Define Background Knowledge</dd>
+</dl>
+
+## Causal Discovery Algorithms
+
+Core search algorithms implemented or wrapped by causalDisco.
+
+<dl class="ref-index">
+<dt><code><a href="man/boss.qmd">boss()</a></code></dt>
+<dd>BOSS Algorithm for Causal Discovery</dd>
+
+<dt><code><a href="man/boss_fci.qmd">boss_fci()</a></code></dt>
+<dd>BOSS-FCI Algorithm for Causal Discovery</dd>
+
+<dt><code><a href="man/fci.qmd">fci()</a></code></dt>
+<dd>FCI Algorithm for Causal Discovery</dd>
+
+<dt><code><a href="man/ges.qmd">ges()</a></code></dt>
+<dd>GES Algorithm for Causal Discovery</dd>
+
+<dt><code><a href="man/gfci.qmd">gfci()</a></code></dt>
+<dd>GFCI Algorithm for Causal Discovery</dd>
+
+<dt><code><a href="man/grasp.qmd">grasp()</a></code></dt>
+<dd>GRaSP Algorithm for Causal Discovery</dd>
+
+<dt><code><a href="man/grasp_fci.qmd">grasp_fci()</a></code></dt>
+<dd>GRaSP-FCI Algorithm for Causal Discovery</dd>
+
+<dt><code><a href="man/gs.qmd">gs()</a></code></dt>
+<dd>GS Algorithm for Causal Discovery</dd>
+
+<dt><code><a href="man/iamb-family.qmd">iamb-family()</a></code></dt>
+<dd>IAMB Family of Causal Discovery Algorithms</dd>
+
+<dt><code><a href="man/pc.qmd">pc()</a></code></dt>
+<dd>PC Algorithm for Causal Discovery</dd>
+
+<dt><code><a href="man/rfci.qmd">rfci()</a></code></dt>
+<dd>RFCI Algorithm for Causal Discovery</dd>
+
+<dt><code><a href="man/sp_fci.qmd">sp_fci()</a></code></dt>
+<dd>SP-FCI Algorithm for Causal Discovery</dd>
+
+<dt><code><a href="man/tfci.qmd">tfci()</a></code></dt>
+<dd>TFCI Algorithm for Causal Discovery</dd>
+
+<dt><code><a href="man/tges.qmd">tges()</a></code></dt>
+<dd>TGES Algorithm for Causal Discovery</dd>
+
+<dt><code><a href="man/tpc.qmd">tpc()</a></code></dt>
+<dd>TPC Algorithm for Causal Discovery</dd>
+</dl>
+
+## R6 Classes
+
+<dl class="ref-index">
+<dt><code><a href="man/BnlearnSearch.qmd">BnlearnSearch()</a></code></dt>
+<dd>R6 Interface to bnlearn Search Algorithms</dd>
+
+<dt><code><a href="man/CausalDiscoSearch.qmd">CausalDiscoSearch()</a></code></dt>
+<dd>R6 Interface to causalDisco Search Algorithms</dd>
+
+<dt><code><a href="man/PcalgSearch.qmd">PcalgSearch()</a></code></dt>
+<dd>R6 Interface to pcalg Search Algorithms</dd>
+
+<dt><code><a href="man/TetradSearch.qmd">TetradSearch()</a></code></dt>
+<dd>R6 Interface to Tetrad Search Algorithms</dd>
+</dl>
+
+## Setup for Tetrad Engine
+
+Functions for installing and verifying the Tetrad Java backend.
+
+<dl class="ref-index">
+<dt><code><a href="man/install_tetrad.qmd">install_tetrad()</a></code></dt>
+<dd>Install Tetrad GUI</dd>
+
+<dt><code><a href="man/verify_tetrad.qmd">verify_tetrad()</a></code></dt>
+<dd>Check Tetrad Installation</dd>
+</dl>
+
+## causalDisco Algorithm Run Functions
+
+Low-level functions that execute causalDisco search algorithms and detail their parameters.
+
+<dl class="ref-index">
+<dt><code><a href="man/tfci_run.qmd">tfci_run()</a></code></dt>
+<dd>Run the TFCI Algorithm for Causal Discovery</dd>
+
+<dt><code><a href="man/tges_run.qmd">tges_run()</a></code></dt>
+<dd>Run the TGES Algorithm for Causal Discovery</dd>
+
+<dt><code><a href="man/tpc_run.qmd">tpc_run()</a></code></dt>
+<dd>Run the TPC Algorithm for Causal Discovery</dd>
+</dl>
+
+## Tests for TPC
+
+Test functions implemented for use in the TPC algorithm.
+
+<dl class="ref-index">
+<dt><code><a href="man/cor_test.qmd">cor_test()</a></code></dt>
+<dd>Test for Vanishing Partial Correlations</dd>
+
+<dt><code><a href="man/reg_test.qmd">reg_test()</a></code></dt>
+<dd>Regression-based Information Loss Test</dd>
+</dl>
+
+## Simulation
+
+<dl class="ref-index">
+<dt><code><a href="man/generate_dag_data.qmd">generate_dag_data()</a></code></dt>
+<dd>Generate Synthetic Data from a Linear Gaussian DAG</dd>
+
+<dt><code><a href="man/sim_dag.qmd">sim_dag()</a></code></dt>
+<dd>Simulate a Random DAG</dd>
+
+<dt><code><a href="man/sim_data.qmd">sim_data()</a></code></dt>
+<dd>Generate Synthetic Data from a Linear Gaussian DAG</dd>
+</dl>
+
+## Example Datasets
+
+Small simulated datasets to illustrate causalDisco workflows.
+
+<dl class="ref-index">
+<dt><code><a href="man/cat_data.qmd">cat_data()</a></code></dt>
+<dd>Simulated Categorical Data</dd>
+
+<dt><code><a href="man/cat_data_mcar.qmd">cat_data_mcar()</a></code></dt>
+<dd>Simulated Categorical Data with MCAR</dd>
+
+<dt><code><a href="man/cat_ord_data.qmd">cat_ord_data()</a></code></dt>
+<dd>Simulated Ordered Categorical Data</dd>
+
+<dt><code><a href="man/mix_data.qmd">mix_data()</a></code></dt>
+<dd>Simulated Mixed Data</dd>
+
+<dt><code><a href="man/nlsy97.qmd">nlsy97()</a></code></dt>
+<dd>US National Longitudinal Survey of Youth 1997</dd>
+
+<dt><code><a href="man/num_data.qmd">num_data()</a></code></dt>
+<dd>Simulated Numerical Data</dd>
+
+<dt><code><a href="man/num_data_latent.qmd">num_data_latent()</a></code></dt>
+<dd>Simulated Numerical Data with Latent Variable</dd>
+
+<dt><code><a href="man/tpc_example.qmd">tpc_example()</a></code></dt>
+<dd>Simulated Life-Course Data</dd>
+</dl>
+
+## Printing, Summarizing, and Plotting Objects
+
+<dl class="ref-index">
+<dt><code><a href="man/print.Disco.qmd">print.Disco()</a></code></dt>
+<dd>Print a Disco Object</dd>
+
+<dt><code><a href="man/print.Knowledge.qmd">print.Knowledge()</a></code></dt>
+<dd>Print a Knowledge Object</dd>
+
+<dt><code><a href="man/summary.Disco.qmd">summary.Disco()</a></code></dt>
+<dd>Summarize a Disco Object</dd>
+
+<dt><code><a href="man/summary.Knowledge.qmd">summary.Knowledge()</a></code></dt>
+<dd>Summarize a Knowledge Object</dd>
+
+<dt><code><a href="man/plot.Disco.qmd">plot.Disco()</a></code></dt>
+<dd>Plot a Disco Object</dd>
+
+<dt><code><a href="man/plot.Knowledge.qmd">plot.Knowledge()</a></code></dt>
+<dd>Plot a Knowledge Object</dd>
+
+<dt><code><a href="man/plot.qmd">plot()</a></code></dt>
+<dd>Plot Method for causalDisco Objects</dd>
+
+<dt><code><a href="man/make_tikz.qmd">make_tikz()</a></code></dt>
+<dd>Generate TikZ Code from a Causal Graph</dd>
+</dl>
+
+## Graph Metrics
+
+<dl class="ref-index">
+<dt><code><a href="man/confusion.qmd">confusion()</a></code></dt>
+<dd>Confusion Matrix</dd>
+
+<dt><code><a href="man/evaluate.qmd">evaluate()</a></code></dt>
+<dd>Evaluate Causal Graph Estimates</dd>
+
+<dt><code><a href="man/f1_score.qmd">f1_score()</a></code></dt>
+<dd>F1 score</dd>
+
+<dt><code><a href="man/false_omission_rate.qmd">false_omission_rate()</a></code></dt>
+<dd>False Omission Rate</dd>
+
+<dt><code><a href="man/fdr.qmd">fdr()</a></code></dt>
+<dd>False Discovery Rate</dd>
+
+<dt><code><a href="man/g1_score.qmd">g1_score()</a></code></dt>
+<dd>G1 score</dd>
+
+<dt><code><a href="man/npv.qmd">npv()</a></code></dt>
+<dd>Negative Predictive Value</dd>
+
+<dt><code><a href="man/precision.qmd">precision()</a></code></dt>
+<dd>Precision</dd>
+
+<dt><code><a href="man/recall.qmd">recall()</a></code></dt>
+<dd>Recall</dd>
+
+<dt><code><a href="man/reexports.qmd">reexports()</a></code></dt>
+<dd>Objects exported from other packages</dd>
+
+<dt><code><a href="man/specificity.qmd">specificity()</a></code></dt>
+<dd>Specificity</dd>
+</dl>
+
+## Knowledge helpers
+
+<dl class="ref-index">
+<dt><code><a href="man/add_exogenous.qmd">add_exogenous()</a></code></dt>
+<dd>Add Exogenous Variables to Knowledge</dd>
+
+<dt><code><a href="man/add_tier.qmd">add_tier()</a></code></dt>
+<dd>Add a Tier to Knowledge</dd>
+
+<dt><code><a href="man/add_to_tier.qmd">add_to_tier()</a></code></dt>
+<dd>Add Variables to a Tier in Knowledge</dd>
+
+<dt><code><a href="man/add_vars.qmd">add_vars()</a></code></dt>
+<dd>Add Variables to Knowledge</dd>
+
+<dt><code><a href="man/as_bnlearn_knowledge.qmd">as_bnlearn_knowledge()</a></code></dt>
+<dd>Convert Knowledge to bnlearn Knowledge</dd>
+
+<dt><code><a href="man/as_pcalg_constraints.qmd">as_pcalg_constraints()</a></code></dt>
+<dd>Convert Knowledge to pcalg Knowledge</dd>
+
+<dt><code><a href="man/as_tetrad_knowledge.qmd">as_tetrad_knowledge()</a></code></dt>
+<dd>Convert Knowledge to Tetrad Knowledge</dd>
+
+<dt><code><a href="man/convert_tiers_to_forbidden.qmd">convert_tiers_to_forbidden()</a></code></dt>
+<dd>Convert Tiered Knowledge to Forbidden Knowledge</dd>
+
+<dt><code><a href="man/deparse_knowledge.qmd">deparse_knowledge()</a></code></dt>
+<dd>Deparse a Knowledge Object into Knowledge DSL Code</dd>
+
+<dt><code><a href="man/forbid_edge.qmd">forbid_edge()</a></code></dt>
+<dd>Add Forbidden Edges to Knowledge</dd>
+
+<dt><code><a href="man/get_tiers.qmd">get_tiers()</a></code></dt>
+<dd>Get Tiers from Knowledge</dd>
+
+<dt><code><a href="man/knowledge.qmd">knowledge()</a></code></dt>
+<dd>Define Background Knowledge</dd>
+
+<dt><code><a href="man/knowledge_to_caugi.qmd">knowledge_to_caugi()</a></code></dt>
+<dd>Convert Knowledge to Caugi</dd>
+
+<dt><code><a href="man/plus-.Knowledge.qmd">+.Knowledge()</a></code></dt>
+<dd>Merge Knowledge Objects</dd>
+
+<dt><code><a href="man/remove_edge.qmd">remove_edge()</a></code></dt>
+<dd>Remove an Edge from Knowledge</dd>
+
+<dt><code><a href="man/remove_tiers.qmd">remove_tiers()</a></code></dt>
+<dd>Remove Tiers from Knowledge</dd>
+
+<dt><code><a href="man/remove_vars.qmd">remove_vars()</a></code></dt>
+<dd>Remove Variables from Knowledge</dd>
+
+<dt><code><a href="man/reorder_tiers.qmd">reorder_tiers()</a></code></dt>
+<dd>Reorder Tiers in Knowledge</dd>
+
+<dt><code><a href="man/reposition_tier.qmd">reposition_tier()</a></code></dt>
+<dd>Move a Tier Relative to Another in Knowledge</dd>
+
+<dt><code><a href="man/require_edge.qmd">require_edge()</a></code></dt>
+<dd>Add Required Edges to Knowledge</dd>
+
+<dt><code><a href="man/seq_tiers.qmd">seq_tiers()</a></code></dt>
+<dd>Generate a Bundle of Tier–Variable Formulas</dd>
+
+<dt><code><a href="man/set_knowledge.qmd">set_knowledge()</a></code></dt>
+<dd>Set Background Knowledge to Disco Method</dd>
+
+<dt><code><a href="man/unfreeze.qmd">unfreeze()</a></code></dt>
+<dd>Unfreeze a Knowledge Object.</dd>
+</dl>
+
+## Extend causalDisco
+
+Functions for extending causalDisco with new algorithms from the available engines.
+
+<dl class="ref-index">
+<dt><code><a href="man/as_disco.qmd">as_disco()</a></code></dt>
+<dd>Wrap a Graph as a Disco Object</dd>
+
+<dt><code><a href="man/distribute_engine_args.qmd">distribute_engine_args()</a></code></dt>
+<dd>Distribute and Validate Engine Arguments</dd>
+
+<dt><code><a href="man/list_registered_engines.qmd">list_registered_engines()</a></code></dt>
+<dd>List Registered Engines</dd>
+
+<dt><code><a href="man/list_registered_tetrad_algorithms.qmd">list_registered_tetrad_algorithms()</a></code></dt>
+<dd>List Registered Tetrad Algorithms</dd>
+
+<dt><code><a href="man/make_method.qmd">make_method()</a></code></dt>
+<dd>Create a Custom Causal Discovery Method</dd>
+
+<dt><code><a href="man/make_runner.qmd">make_runner()</a></code></dt>
+<dd>Create a Custom Runner for a Causal Discovery Algorithm</dd>
+
+<dt><code><a href="man/new_disco_method.qmd">new_disco_method()</a></code></dt>
+<dd>Add a New causalDisco Method</dd>
+
+<dt><code><a href="man/register_engine.qmd">register_engine()</a></code></dt>
+<dd>Register a New Engine</dd>
+
+<dt><code><a href="man/register_tetrad_algorithm.qmd">register_tetrad_algorithm()</a></code></dt>
+<dd>Register a New Tetrad Algorithm</dd>
+
+<dt><code><a href="man/reset_engine_registry.qmd">reset_engine_registry()</a></code></dt>
+<dd>Reset the Engine Registry</dd>
+
+<dt><code><a href="man/reset_tetrad_alg_registry.qmd">reset_tetrad_alg_registry()</a></code></dt>
+<dd>Reset the Tetrad Algorithm Registry</dd>
+</dl>

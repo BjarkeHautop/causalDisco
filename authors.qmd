@@ -1,0 +1,32 @@
+---
+title: "Authors and Citation"
+---
+
+## Authors
+
+<ul class="list-unstyled">
+<li><p><strong>Bjarke Hautop Kristensen</strong>. Author, maintainer.</p></li>
+<li><p><strong>Frederik Fabricius-Bjerre</strong>. Author.</p></li>
+<li><p><strong>Anne Helby Petersen</strong>. Author.</p></li>
+<li><p><strong>Claus Thorn Ekstrøm</strong>. Author.</p></li>
+<li><p><strong>Tobias Ellegaard Larsen</strong>. Contributor.</p></li>
+</ul>
+
+## Citation {#citation}
+
+<p><small class="dont-index">Source: <a href="https://github.com/disco-coders/causalDisco/blob/HEAD/DESCRIPTION"><code>DESCRIPTION</code></a></small></p>
+
+<p>Hautop Kristensen B, Fabricius-Bjerre F, Helby Petersen A, Thorn Ekstrøm C (2026).
+<em>causalDisco: Tools for Causal Discovery on Observational Data</em>.
+R package version 1.2.1.9000, <a href="https://github.com/disco-coders/causalDisco">https://github.com/disco-coders/causalDisco</a>. 
+</p>
+
+```bibtex
+@Manual{,
+  title = {causalDisco: Tools for Causal Discovery on Observational Data},
+  author = {Bjarke {Hautop Kristensen} and Frederik Fabricius-Bjerre and Anne {Helby Petersen} and Claus {Thorn Ekstrøm}},
+  year = {2026},
+  note = {R package version 1.2.1.9000},
+  url = {https://github.com/disco-coders/causalDisco},
+}
+```
