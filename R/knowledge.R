@@ -73,7 +73,6 @@
 #' @example inst/roxygen-examples/knowledge-example.R
 #'
 #' @family knowledge helpers
-#' @concept knowledge-helper
 #'
 #' @export
 knowledge <- function(...) {

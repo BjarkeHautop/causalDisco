@@ -1,4 +1,5 @@
 
+
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
 # causalDisco <a href="https://disco-coders.github.io/causalDisco/"><img src="man/figures/logo.png" align="right" height="135" alt="causalDisco website" /></a>
@@ -9,7 +10,7 @@
 coverage](https://codecov.io/gh/disco-coders/causaldisco/branch/main/graph/badge.svg)](https://app.codecov.io/github/disco-coders/causaldisco/tree/main)
 [![R-CMD-check](https://github.com/disco-coders/causalDisco/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/disco-coders/causalDisco/actions/workflows/R-CMD-check.yaml)
 [![CRAN
-status](https://www.r-pkg.org/badges/version/causalDisco)](https://CRAN.R-project.org/package=causalDisco)
+status](https://www.r-pkg.org/badges/version/causalDisco.png)](https://CRAN.R-project.org/package=causalDisco)
 <!-- badges: end -->
 
 causalDisco provides a unified interface for causal discovery on
@@ -34,7 +35,11 @@ by methodological class, with the supported engines and output graph
 class for each (function identifiers given in parentheses).
 
 <p align="center">
-<img src="man/figures/README-algorithms-table.svg" alt="Table of causal discovery algorithms available in causalDisco, grouped by methodological class (constraint-based, score-based, hybrid), with the supported engines and output graph class for each." width="380" />
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="man/figures/algorithms-table-dark.svg" />
+<img src="man/figures/algorithms-table-light.svg" alt="Table of causal discovery algorithms available in causalDisco, grouped by methodological class (constraint-based, score-based, hybrid), with the supported engines and output graph class for each." width="380" />
+</picture>
 </p>
 
 ## Installation
@@ -63,7 +68,7 @@ instructions below for setting up Java and Tetrad.
 causalDisco provides an interface to the Java library Tetrad for causal
 discovery algorithms. To use algorithms from Tetrad you need to install
 a Java Development Kit (JDK) \>= 21. We recommend Eclipse Temurin
-(OpenJDK), available at <https://adoptium.net/en-GB/temurin/releases>.
+(OpenJDK), available at https://adoptium.net/en-GB/temurin/releases.
 When using the installer from the Temurin website, make sure to select
 the option to set the `JAVA_HOME` environment variable during
 installation, so rJava correctly detects the Java installation.
@@ -195,12 +200,13 @@ function:
 plot(disco_cd_tpc)
 ```
 
-<img src="man/figures/README-plot-1.png" alt="A causal graph with the known tiers indicated by vertical positioning of the nodes." width="100%" />
+<img src="man/figures/README-plot-1.png" style="width:100.0%"
+data-fig-alt="A causal graph with the known tiers indicated by vertical positioning of the nodes." />
 
 Please see our pkgdown site for more detailed introductions to the
 package and its features, such as how to incorporate knowledge, run
 causal discovery, and visualize results, here:
-<https://disco-coders.github.io/causalDisco/>
+https://disco-coders.github.io/causalDisco/
 
 ## Bugs & requests
 

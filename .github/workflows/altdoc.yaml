@@ -8,22 +8,24 @@ on:
     types: [published]
   workflow_dispatch:
 
-name: pkgdown.yaml
+name: altdoc.yaml
 
 permissions: read-all
 
 jobs:
-  pkgdown:
+  altdoc:
     runs-on: ubuntu-latest
     # Only restrict concurrency for non-PR jobs
     concurrency:
-      group: pkgdown-${{ github.event_name != 'pull_request' || github.run_id }}
+      group: altdoc-${{ github.event_name != 'pull_request' || github.run_id }}
     env:
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v7
+
+      - uses: quarto-dev/quarto-actions/setup@v2
 
       - uses: r-lib/actions/setup-pandoc@v2
 
@@ -38,14 +40,14 @@ jobs:
 
       - uses: r-lib/actions/setup-r-dependencies@v2
         with:
-          extra-packages: any::pkgdown, local::.
+          extra-packages: any::altdoc, local::.
           needs: website
 
       - name: Install Tetrad
         run: Rscript .github/workflows/install-tetrad.R
 
       - name: Build site
-        run: pkgdown::build_site_github_pages(new_process = FALSE, install = FALSE)
+        run: altdoc::render_docs()
         shell: Rscript {0}
 
       - name: Deploy to GitHub pages 🚀

@@ -25,3 +25,8 @@ inst/doc
 .positai
 **/.quarto/
 CRAN-SUBMISSION
+
+_quarto/*
+!_quarto/_freeze/
+altdoc/freeze.rds
+altdoc/pkgdown.yml

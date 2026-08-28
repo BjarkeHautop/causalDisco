@@ -22,6 +22,8 @@ man-roxygen
 ^_pkgdown\.yml$
 ^docs$
 ^pkgdown$
+^altdoc$
+^_quarto$
 ^doc$
 ^Meta$
 ^[.]?air[.]toml$
@@ -40,3 +42,4 @@ man-roxygen
 ^vignettes/articles/*_files$
 ^vignettes/articles$
 ^data-raw$
+^tools$
