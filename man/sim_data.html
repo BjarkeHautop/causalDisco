@@ -474,26 +474,26 @@ Optional integer. Sets the random seed for reproducibility.
 <span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(sim_data)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 6 × 3
-        A      B      C
-    &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;
-1  1.01    0.139  3.19 
-2 -1.45   -1.10  -0.258
-3  0.0331 -1.03   0.907
-4  0.0410 -0.669 -1.29 
-5 -0.823  -0.939 -0.527
-6 -0.762   0.260 -0.487</code></pre>
+       A      B      C
+   &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;
+1  0.183 -0.755 -1.05 
+2 -0.858  1.02   0.444
+3  1.37  -0.620  0.212
+4  0.179 -0.320  0.483
+5  1.69  -1.61  -0.802
+6  0.612 -1.48   1.14 </code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">attr</span>(sim_data, <span class="st">"generating_model"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>$dgp
 $dgp$A
-rnorm(n, sd = 1.42)
+rnorm(n, sd = 1.213)
 
 $dgp$B
-A * 0.63 + rnorm(n, sd = 1.03)
+A * -0.551 + rnorm(n, sd = 0.674)
 
 $dgp$C
-A * 0.28 + B * -0.491 + rnorm(n, sd = 1.482)</code></pre>
+A * -0.248 + B * -0.39 + rnorm(n, sd = 1.322)</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Simulate with custom equation for node C</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>sim_data_custom <span class="ot">&lt;-</span> <span class="fu">sim_data</span>(</span>

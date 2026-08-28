@@ -1,6 +1,10 @@
 project:
   type: website
   output-dir: ../docs/
+  # Quarto's resource scanner only picks up files referenced through
+  # standard image/link syntax (Pandoc AST nodes) or plain <img src=...>.
+  resources:
+    - man/figures/algorithms-table-dark.svg
 
 language:
   search-text-placeholder: " Search for"
